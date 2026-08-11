@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>새 글 작성</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="eyebrow">OpenTutorials</span>
+          <h1><a href="list.php">토픽 노트</a></h1>
+        </div>
+        <a class="btn btn-ghost" href="list.php">목록으로</a>
+      </header>
+
+      <section class="card form-card form-wrap">
+        <h2>새 글 작성</h2>
+        <form action="process.php?mode=insert" method="post">
+          <div class="field">
+            <label for="title">제목</label>
+            <input id="title" type="text" name="title" placeholder="제목을 입력하세요" required />
+          </div>
+          <div class="field">
+            <label for="description">본문</label>
+            <textarea id="description" name="description" placeholder="내용을 입력하세요" required></textarea>
+          </div>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">저장하기</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </body>
+</html>
